@@ -19,7 +19,7 @@
     "test": "npm run lint"
   },
   "dependencies": {
-    "marked": "0.3.5",
+    "marked": "4.0.10",
     "radium": "0.18.0",
     "react": "15.2.1",
     "react-dom": "15.2.1",
@@ -58,7 +58,7 @@
     "stats-webpack-plugin": "^0.2.1",
     "style-loader": "^0.12.4",
     "webpack": "^1.9.10",
-    "webpack-dev-middleware": "^1.2.0",
+    "webpack-dev-middleware": "^8.0.3",
     "webpack-hot-middleware": "^2.2.0"
   },
   "keywords": [
